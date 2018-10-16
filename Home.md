@@ -1,3 +1,3 @@
 Welcome to the Gemini wiki!
 
-See the FAQ here: [[FAQ]]
+See the [[FAQ]] for help with troubleshooting.
