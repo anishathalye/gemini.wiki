@@ -2,7 +2,7 @@ FAQ / troubleshooting tips.
 
 # Institution logos
 
-See https://github.com/anishathalye/gemini/issues/4 for how to add institution logos to the poster header.
+See [here](https://github.com/anishathalye/gemini/issues/4) for how to add institution logos to the poster header.
 
 # Using `subfig` / `subcaption`
 
